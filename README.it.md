@@ -8,7 +8,9 @@
 
 Un remix di **Hokuto no Ken – Shin Seikimatsu Kyuuseishu Densetsu** (1989), il gioco giapponese da cui deriva *Last Battle*.
 
-I quattro labirinti diventano percorsi di combattimento a scorrimento, con fondali originali e nemici dei rispettivi capitoli. Restano i nodi della mappa, gli eventi narrativi, i boss e le condizioni di progressione.
+L’idea nasce dalla voglia di rendere più piacevole un gioco a cui sono affezionato, intervenendo soprattutto sui suoi lunghi labirinti. In questa versione diventano percorsi di combattimento a scorrimento orizzontale, costruiti con i fondali originali e popolati dai nemici dei rispettivi capitoli.
+
+La struttura dell’avventura rimane intatta: stessi nodi sulla mappa, stessi incontri, stessi boss. Per chi vuole giocarlo in italiano, il remix è disponibile anche con una traduzione che riprende nomi ed espressioni del nostro doppiaggio dell’anime.
 
 ## Download — versioni beta
 
@@ -17,46 +19,62 @@ I quattro labirinti diventano percorsi di combattimento a scorrimento, con fonda
 | Remix e traduzione italiana · v0.11 | [Scarica BPS](patches/Hokuto-II-v11-Italiano.bps) | `5DD1D3C1` |
 | Remix con testi giapponesi originali · v0.11.1 | [Scarica BPS](patches/Hokuto-Remix-v11-1-JP.bps) | `EE123EAF` |
 
-La versione giapponese non è una traduzione inglese. Entrambe richiedono la ROM giapponese originale, non quella di *Last Battle*. La JP v0.11.1 corregge l'ingresso nella prima prigione e sostituisce la JP v0.11; la versione italiana non presenta quella regressione.
+Entrambe le patch si applicano alla **ROM giapponese originale**, non a quella di *Last Battle*. L’edizione giapponese mantiene i testi originali: non contiene una traduzione inglese.
 
-## Miglioramenti
+La v0.11.1 giapponese corregge l’ingresso nella prima prigione e sostituisce la precedente v0.11. Per l’edizione italiana resta valida la v0.11.
 
-- Quattro corridoi con nemici dei rispettivi capitoli.
-- Conservati gli incontri con i Falchi Gemelli, l'Imperatrice, Ronn nella sua arena e il sigillo del Santuario.
-- Camera migliorata, pavimenti corretti e maggiore spazio durante gli eventi.
-- Tratto di avvicinamento all'arena di Ronn.
-- Energia infinita attivabile con un codice, spenta normalmente.
-- Edizione italiana: dialoghi, prologo, titoli dei capitoli, stato ed epilogo tradotti; nomi adattati al doppiaggio italiano.
-- Edizione giapponese: testi originali; credito e conferma cheat aggiunti in inglese.
-- Musica originale conservata.
+## Cosa cambia
+
+- **Quattro labirinti ripensati:** percorsi di combattimento con nemici provenienti dai rispettivi capitoli.
+- **Tutti gli eventi conclusivi conservati:** i Falchi Gemelli di Nanto, l’Imperatrice, lo scontro con Ronn nella sua arena e il sigillo del Santuario di Hokuto.
+- **Inquadratura più comoda:** durante lo scorrimento Ken rimane al centro dello schermo, lasciando più spazio per vedere arrivare i nemici e reagire.
+- **Fondali ed eventi rifiniti:** corretti i difetti del pavimento e migliorata la distanza tra i personaggi durante gli incontri.
+- **Un avvicinamento più graduale a Ronn:** un breve tratto senza nemici precede il passaggio alla sua arena.
+- **Energia infinita facoltativa:** si attiva con un codice nella schermata del titolo ed è disattivata normalmente.
+- **Traduzione italiana:** dialoghi, prologo, titoli dei capitoli, finestra di stato ed epilogo, con nomi adattati al doppiaggio italiano.
+- **Edizione giapponese:** stessi interventi sul gioco, con i testi originali. Solo il credito aggiunto e la conferma del cheat sono in inglese.
+
+La colonna sonora rimane quella originale.
 
 ![Combattimento nella prigione](images/corridor.png)
 
 ## Come applicare la patch
 
 1. Parti da una copia pulita della ROM giapponese: **524.288 byte, CRC32 `1B6585E7`**.
-2. Scegli una sola delle due BPS e applicala con un programma compatibile con il formato BPS.
-3. Il risultato deve essere di **1.048.576 byte**, con il CRC32 indicato in tabella.
-4. Avvia una nuova partita; non usare save state di versioni precedenti.
+2. Scegli una delle due patch e applicala con un programma compatibile con il formato BPS.
+3. La ROM risultante deve essere di **1.048.576 byte**, con il CRC32 indicato nella tabella dei download.
+4. Avvia una nuova partita, senza usare save state di versioni precedenti.
 
-Le patch sono cumulative e alternative: non sovrapporle tra loro o a vecchie versioni. La ROM del gioco non è inclusa.
+Ogni patch comprende tutte le modifiche della propria edizione: applicala sempre alla ROM originale, senza sovrapporla ad altre patch o a versioni precedenti del remix.
+
+La ROM del gioco non è inclusa.
 
 ## Cheat facoltativo
 
-Sul titolo premi e rilascia separatamente: **↑ ↓ ← → A B C**.
+Nella schermata del titolo, premi e rilascia un pulsante alla volta:
 
-Un lampeggio e **GOD MODE ON** confermano l'attivazione. Ripeti per disattivare; il reset lo spegne. Rimane attivo nei cambi di capitolo. Le reazioni ai colpi e le condizioni di progressione restano presenti.
+**↑ ↓ ← → A B C**
+
+È un po’ la mia versione della costellazione dell’Orsa Maggiore, ma con il pad del Mega Drive. Abbiate pazienza, lavoro con i mezzi che ho!
+
+Un breve lampeggio e la scritta **GOD MODE ON** confermano l’attivazione dell’energia infinita. Ripeti la sequenza sul titolo per disattivarla, oppure premi il reset della console. Il cheat rimane attivo passando da un capitolo all’altro.
+
+Ken continua a reagire ai colpi ricevuti e, per avanzare, bisogna comunque completare gli incontri e gli eventi previsti dal gioco.
 
 ## Collaudo
 
-La v0.10 è stata completata su un vero Mega Drive da Dan Hero. L'italiana v0.11 e la giapponese v0.11.1 hanno superato prove mirate in Genesis Plus GX. Per queste esatte build manca ancora la conferma del collaudo su hardware reale.
+**Entrambe le edizioni disponibili qui — italiana v0.11 e giapponese v0.11.1 — sono state collaudate con successo su un vero Sega Mega Drive.**
 
-Nella JP v0.11.1 sono stati verificati ingresso dalla mappa, nemici, scorrimento e conclusione dei quattro corridoi, fino all'arena per Ronn. Le prove in emulazione impiegano fixture RAM per raggiungere le scene; non equivalgono a una partita completa.
+Alle prove su hardware si affiancano i controlli in Genesis Plus GX su ingressi e scorrimento dei corridoi, nemici, dialoghi, passaggi agli eventi conclusivi, finale e funzionamento del cheat.
+
+Questo non esclude che possa essere sfuggito qualcosa: se incontrate un problema, le vostre segnalazioni saranno preziose per migliorare la patch.
 
 ## Segnalazioni e crediti
 
-Apri una issue indicando edizione, versione, CRC32, macchina o emulatore, punto del gioco e passaggi per riprodurre il problema. Sono utili foto e brevi video; non allegare ROM.
+Ogni segnalazione è benvenuta, anzi incoraggiata! Aprite una **issue** indicando quale edizione e versione state usando, la console o l’emulatore e il punto del gioco in cui si presenta il problema. Se riuscite, aggiungete i passaggi per riprodurlo e il CRC32 della ROM modificata.
 
-Progetto: **Dan Hero**. Sviluppo assistito da ChatGPT/Codex; scelte di adattamento e collaudo su hardware reale a cura di Dan Hero.
+Foto e brevi video sono molto utili; non allegate ROM.
 
-Progetto amatoriale non ufficiale. Gioco, personaggi, grafica e audio originali appartengono ai rispettivi titolari. Conservati i crediti originali del gioco.
+Progetto a cura di **Dan Hero (Danilo Dellafrana)**, con sviluppo assistito da ChatGPT/Codex. Scelte di adattamento e collaudo su hardware reale a cura di Dan Hero.
+
+Hokuto Remix è un progetto amatoriale non ufficiale. Il gioco, i personaggi, la grafica e l’audio originali appartengono ai rispettivi titolari. I crediti originali del gioco sono stati conservati.
