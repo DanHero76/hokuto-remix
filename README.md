@@ -6,68 +6,75 @@
 
 ![Hokuto Remix title screen](images/title.png)
 
-A gameplay remix of the 1989 Japanese **Hokuto no Ken – Shin Seikimatsu Kyuuseishu Densetsu**, the game adapted internationally as *Last Battle*.
+A remix of **Hokuto no Ken – Shin Seikimatsu Kyuuseishu Densetsu** (1989), the Japanese game that became *Last Battle* overseas.
 
-The four maze stages become side-scrolling combat corridors, using the original environments and enemies from their respective chapters. Map nodes, story events, bosses and progression are preserved.
+This project grew out of a simple wish: to make a game I’m fond of more enjoyable, starting with its lengthy maze stages. All four have been rebuilt as side-scrolling combat sections, using the original backgrounds and enemies from their respective chapters.
 
-## Download — beta editions
+The adventure keeps its original structure, map locations, story encounters and bosses. An Italian edition is also available, with a translation inspired by the names and dialogue of the Italian anime dub.
+
+## Downloads — beta releases
 
 | Edition | Patch | Output CRC32 |
 | --- | --- | --- |
-| Italian translation + remix · v0.11 | [Download BPS](patches/Hokuto-II-v11-Italiano.bps) | `5DD1D3C1` |
-| Original Japanese text + remix · v0.11.1 | [Download BPS](patches/Hokuto-Remix-v11-1-JP.bps) | `EE123EAF` |
+| Gameplay remix + Italian translation · v0.11 | [Download BPS](patches/Hokuto-II-v11-Italiano.bps) | `5DD1D3C1` |
+| Gameplay remix + original Japanese text · v0.11.1 | [Download BPS](patches/Hokuto-Remix-v11-1-JP.bps) | `EE123EAF` |
 
-The Japanese edition is **not an English translation**. Both patches require the Japanese game; neither supports the *Last Battle* ROM. Japanese v0.11.1 replaces the faulty Japanese v0.11 release and fixes first-corridor entry direction. Italian v0.11 is unaffected.
+Both patches require the **original Japanese ROM**, not the *Last Battle* ROM. The Japanese edition retains the original text; it is not an English translation.
 
-## Features
+Japanese v0.11.1 fixes the entrance to the first prison and replaces Japanese v0.11. The Italian edition remains at v0.11 and is unaffected by that issue.
 
-- Four rebuilt combat corridors with chapter-appropriate enemies.
-- Original concluding events: the Nanto twins, the Empress, Ronn's arena and the Hokuto sanctuary seal.
-- Improved camera positioning, floor graphics and spacing at story events.
-- A longer approach before the transition to Ronn's arena.
-- Optional infinite-health cheat, disabled by default.
-- Italian edition: translated dialogue, introduction, chapter headings, status labels and ending, with names adapted to the Italian anime dub.
-- Japanese edition: original Japanese text. Added title credit and cheat feedback use English.
-- Original music retained.
+## What’s changed?
 
-![Combat in the rebuilt prison](images/corridor.png)
-![Original Japanese dialogue at the concluding event](images/event-jp.png)
+- **Four redesigned maze stages:** combat sections populated with enemies from their respective chapters.
+- **All concluding events preserved:** the Harn brothers, Lui the Celestial Empress, the fight with Han in his arena, and the seal at Taiseiden.
+- **Improved camera positioning:** Kenshiro stays centred during scrolling, giving you more room to see approaching enemies and react.
+- **Visual and event adjustments:** corrected floor graphics and improved spacing between characters during story encounters.
+- **A more gradual approach to Han:** a short stretch without enemies leads into the transition to his arena.
+- **Optional infinite health:** enabled through a title-screen code and switched off by default.
+- **Italian edition:** translated dialogue, introduction, chapter headings, status window and ending, with names adapted to the Italian anime dub.
+- **Japanese edition:** the same gameplay changes with the original Japanese text. Only the added title credit and cheat confirmation are in English.
 
-Screenshots captured in emulation during testing.
+The original soundtrack is unchanged.
 
-## Apply the patch
+![Combat in the redesigned prison](images/corridor.png)
 
-1. Use a clean dump of the original Japanese ROM: **524,288 bytes, CRC32 `1B6585E7`**.
-2. Download **one** of the BPS patches above.
-3. Apply it with a BPS-compatible patcher to a copy of that clean ROM.
-4. Check the resulting ROM: **1,048,576 bytes**, with the output CRC32 shown above.
-5. Start a new game. Do not reuse save states from earlier versions.
+## Applying the patch
 
-The patches are cumulative alternatives. Do not apply them over each other or over a previously modified ROM. This repository distributes patches only; it does not include the game ROM.
+1. Start with a clean copy of the Japanese ROM: **524,288 bytes, CRC32 `1B6585E7`**.
+2. Choose one of the two patches and apply it with a BPS-compatible patcher.
+3. The resulting ROM should be **1,048,576 bytes**, with the output CRC32 shown in the download table.
+4. Start a new game rather than loading a save state from an earlier version.
 
-## Optional god mode
+Each patch includes all changes for its edition. Always apply it to the original ROM; do not apply it over another patch or an earlier remix release.
+
+The game ROM is not included.
+
+## Optional cheat
 
 At the title screen, press and release each button separately:
 
 **↑ ↓ ← → A B C**
 
-A brief flash and **GOD MODE ON** confirm activation. Repeat the sequence to disable it. Reset disables it; chapter transitions preserve it. Hit reactions and progression requirements remain in place.
+Think of it as my attempt to draw the Big Dipper with a Mega Drive controller. Bear with me — I’m working with what I’ve got!
 
-## Testing status
+A brief flash and **GOD MODE ON** confirm that infinite health is enabled. Repeat the sequence at the title screen to turn it off, or reset the console. It stays enabled between chapters.
 
-- v0.10: complete real Mega Drive playthrough reported by the project owner.
-- Italian v0.11: targeted Genesis Plus GX tests, including cheat and ending.
-- Japanese v0.11.1: targeted Genesis Plus GX tests covering map entry, scrolling, enemies and concluding events in all four corridors, up to the boss arena for Ronn; cheat also checked.
-- Real-hardware confirmation of these exact downloadable builds is pending.
+Kenshiro still reacts to enemy hits, and you still need to complete the encounters and events required to progress.
 
-Emulator checks use RAM fixtures to reach scenes and do not constitute full playthroughs. The initial Japanese v0.11 entry-direction bug was found during real-hardware testing and is corrected in v0.11.1.
+## Testing
 
-## Feedback
+**Both editions available here — Italian v0.11 and Japanese v0.11.1 — have been successfully tested on a real Sega Mega Drive.**
 
-Please open an issue with the edition and version, ROM output CRC32, hardware or emulator used, chapter/location, steps to reproduce, and a screenshot or short video if possible. Do not attach ROM files.
+Hardware testing is complemented by targeted Genesis Plus GX checks covering corridor entrances, scrolling, enemies, dialogue, transitions to concluding events, the ending and the cheat.
 
-## Credits
+That doesn’t mean every possible issue has been ruled out. If you spot something wrong, your feedback will help improve the patch.
 
-Project: **Dan Hero**. Development assisted by ChatGPT/Codex; adaptation choices and real-hardware testing by Dan Hero.
+## Feedback and credits
 
-An unofficial fan project. Original game, characters, graphics and audio belong to their respective rights holders. Original in-game staff credits are retained.
+Bug reports are welcome! Please open an **issue** and include the edition and version you’re using, your console or emulator, and where the problem occurs. If possible, add steps to reproduce it and the CRC32 of your patched ROM.
+
+Screenshots and short videos are useful. Please do not attach ROM files.
+
+Project by **Dan Hero (Danilo Dellafrana)**, with development assisted by ChatGPT/Codex. Adaptation decisions and real-hardware testing by Dan Hero.
+
+Hokuto Remix is an unofficial fan project. The original game, characters, graphics and audio belong to their respective rights holders. The original in-game credits have been preserved.
