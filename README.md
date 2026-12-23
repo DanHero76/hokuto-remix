@@ -16,14 +16,18 @@ The adventure keeps its original structure, map locations, story encounters and 
 
 | Edition | Patch | Output CRC32 |
 | --- | --- | --- |
+| **Gameplay remix + Italian translation · v20** | [Download BPS](patches/Hokuto-Remix-v20-IT.bps) | `674BD8D2` |
+| **Gameplay remix + original Japanese text · v20** | [Download BPS](patches/Hokuto-Remix-v20-JP.bps) | `97BD1AC8` |
 | Gameplay remix + Italian translation · v0.11 | [Download BPS](patches/Hokuto-II-v11-Italiano.bps) | `5DD1D3C1` |
 | Gameplay remix + original Japanese text · v0.11.1 | [Download BPS](patches/Hokuto-Remix-v11-1-JP.bps) | `EE123EAF` |
 
-Both patches require the **original Japanese ROM**, not the *Last Battle* ROM. The Japanese edition retains the original text; it is not an English translation.
+All patches require the **original Japanese ROM**, not the *Last Battle* ROM. The Japanese edition retains the original text; it is not an English translation.
 
-Japanese v0.11.1 fixes the entrance to the first prison and replaces Japanese v0.11. The Italian edition remains at v0.11 and is unaffected by that issue.
+v20 is the latest release for both editions. Earlier beta releases remain available for reference. Japanese v0.11.1 fixed the entrance to the first prison in v0.11.
 
 ## What’s changed?
+
+The following changes describe the latest version.
 
 - **Four redesigned maze stages:** combat sections populated with enemies from their respective chapters.
 - **All concluding events preserved:** the Harn brothers, Lui the Celestial Empress, the fight with Han in his arena, and the seal at Taiseiden.
@@ -33,16 +37,33 @@ Japanese v0.11.1 fixes the entrance to the first prison and replaces Japanese v0
 - **Optional infinite health:** enabled through a title-screen code and switched off by default.
 - **Italian edition:** translated dialogue, introduction, chapter headings, status window and ending, with names adapted to the Italian anime dub.
 - **Japanese edition:** the same gameplay changes with the original Japanese text. Only the added title credit and cheat confirmation are in English.
-
-The original soundtrack is unchanged.
+- **New soundtrack:** music by Luke McQueen.
+- **Boss Battle Intros:** the opponent’s name and, where applicable, title are displayed before the fight.
+- **Improved fonts:** refined lettering on inter-stage screens.
+- **Bug fixes:** various corrections and additional refinements.
 
 ![Combat in the redesigned prison](images/corridor.png)
+
+| Italian edition | Japanese edition |
+| :---: | :---: |
+| ![Boss Battle Intro in Italian](images/falcoit.png) | ![Boss Battle Intro in Japanese](images/falcojp.png) |
+
+## Soundtrack
+
+Special thanks to **Luke McQueen** for the Remix soundtrack.
+
+| Track | Where it plays |
+| --- | --- |
+| Tough Boy Full | Prologue |
+| Tough Boy Loop | Stages |
+| Ai Wo Torimodose | Boss battles |
+| Heart of Madness | Map and interludes |
 
 ## Applying the patch
 
 1. Start with a clean copy of the Japanese ROM: **524,288 bytes, CRC32 `1B6585E7`**.
-2. Choose one of the two patches and apply it with a BPS-compatible patcher.
-3. The resulting ROM should be **1,048,576 bytes**, with the output CRC32 shown in the download table.
+2. Choose your edition and version, then apply the corresponding patch with a BPS-compatible patcher.
+3. The resulting ROM should be **4,194,304 bytes (4 MB)** for v20, or **1,048,576 bytes (1 MB)** for the earlier beta releases, with the output CRC32 shown in the download table.
 4. Start a new game rather than loading a save state from an earlier version.
 
 Each patch includes all changes for its edition. Always apply it to the original ROM; do not apply it over another patch or an earlier remix release.
@@ -63,7 +84,7 @@ Kenshiro still reacts to enemy hits, and you still need to complete the encounte
 
 ## Testing
 
-**Both editions available here — Italian v0.11 and Japanese v0.11.1 — have been successfully tested on a real Sega Mega Drive.**
+**The earlier Italian v0.11 and Japanese v0.11.1 editions were successfully tested on a real Sega Mega Drive.**
 
 Hardware testing is complemented by targeted Genesis Plus GX checks covering corridor entrances, scrolling, enemies, dialogue, transitions to concluding events, the ending and the cheat.
 
@@ -76,5 +97,8 @@ Bug reports are welcome! Please open an **issue** and include the edition and ve
 Screenshots and short videos are useful. Please do not attach ROM files.
 
 Project by **Dan Hero (Danilo Dellafrana)**, with development assisted by ChatGPT/Codex. Adaptation decisions and real-hardware testing by Dan Hero.
+
+- **Luke McQueen** — Soundtrack.
+- **Bisboch** — Wisdom and invaluable advice.
 
 Hokuto Remix is an unofficial fan project. The original game, characters, graphics and audio belong to their respective rights holders. The original in-game credits have been preserved.

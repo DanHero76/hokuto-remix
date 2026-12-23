@@ -16,14 +16,18 @@ La struttura dell’avventura rimane intatta: stessi nodi sulla mappa, stessi in
 
 | Edizione | Patch | CRC32 risultante |
 | --- | --- | --- |
+| **Remix e traduzione italiana · v20** | [Scarica BPS](patches/Hokuto-Remix-v20-IT.bps) | `674BD8D2` |
+| **Remix con testi giapponesi originali · v20** | [Scarica BPS](patches/Hokuto-Remix-v20-JP.bps) | `97BD1AC8` |
 | Remix e traduzione italiana · v0.11 | [Scarica BPS](patches/Hokuto-II-v11-Italiano.bps) | `5DD1D3C1` |
 | Remix con testi giapponesi originali · v0.11.1 | [Scarica BPS](patches/Hokuto-Remix-v11-1-JP.bps) | `EE123EAF` |
 
-Entrambe le patch si applicano alla **ROM giapponese originale**, non a quella di *Last Battle*. L’edizione giapponese mantiene i testi originali: non contiene una traduzione inglese.
+Tutte le patch si applicano alla **ROM giapponese originale**, non a quella di *Last Battle*. L’edizione giapponese mantiene i testi originali: non contiene una traduzione inglese.
 
-La v0.11.1 giapponese corregge l’ingresso nella prima prigione e sostituisce la precedente v0.11. Per l’edizione italiana resta valida la v0.11.
+La v20 è la versione più recente di entrambe le edizioni. Le beta precedenti rimangono disponibili per riferimento. La v0.11.1 giapponese correggeva l’ingresso nella prima prigione della v0.11.
 
 ## Cosa cambia
+
+Le modifiche elencate qui si riferiscono alla versione più recente.
 
 - **Quattro labirinti ripensati:** percorsi di combattimento con nemici provenienti dai rispettivi capitoli.
 - **Tutti gli eventi conclusivi conservati:** i Falchi Gemelli di Nanto, l’Imperatrice, lo scontro con Ronn nella sua arena e il sigillo del Santuario di Hokuto.
@@ -33,16 +37,33 @@ La v0.11.1 giapponese corregge l’ingresso nella prima prigione e sostituisce l
 - **Energia infinita facoltativa:** si attiva con un codice nella schermata del titolo ed è disattivata normalmente.
 - **Traduzione italiana:** dialoghi, prologo, titoli dei capitoli, finestra di stato ed epilogo, con nomi adattati al doppiaggio italiano.
 - **Edizione giapponese:** stessi interventi sul gioco, con i testi originali. Solo il credito aggiunto e la conferma del cheat sono in inglese.
-
-La colonna sonora rimane quella originale.
+- **Nuova colonna sonora:** musiche a cura di Luke McQueen.
+- **Presentazione dei boss (Boss Battle Intro):** il nome e, dove previsto, l’appellativo dell’avversario compaiono prima del combattimento.
+- **Font migliorati:** caratteri rifiniti nelle schermate di intermezzo tra i livelli.
+- **Bugfix:** diverse correzioni e ulteriori rifiniture.
 
 ![Combattimento nella prigione](images/corridor.png)
+
+| Edizione italiana | Edizione giapponese |
+| :---: | :---: |
+| ![Presentazione del boss in italiano](images/falcoit.png) | ![Presentazione del boss in giapponese](images/falcojp.png) |
+
+## Colonna sonora
+
+Grazie a **Luke McQueen** per la colonna sonora del Remix.
+
+| Brano | Dove si sente |
+| --- | --- |
+| Tough Boy Full | Prologo |
+| Tough Boy Loop | Stage |
+| Ai Wo Torimodose | Scontri con i boss |
+| Heart of Madness | Mappa e intermezzi |
 
 ## Come applicare la patch
 
 1. Parti da una copia pulita della ROM giapponese: **524.288 byte, CRC32 `1B6585E7`**.
-2. Scegli una delle due patch e applicala con un programma compatibile con il formato BPS.
-3. La ROM risultante deve essere di **1.048.576 byte**, con il CRC32 indicato nella tabella dei download.
+2. Scegli l’edizione e la versione desiderata e applica la relativa patch con un programma compatibile con il formato BPS.
+3. La ROM risultante deve essere di **4.194.304 byte (4 MB)** per la v20, oppure **1.048.576 byte (1 MB)** per le beta precedenti, con il CRC32 indicato nella tabella dei download.
 4. Avvia una nuova partita, senza usare save state di versioni precedenti.
 
 Ogni patch comprende tutte le modifiche della propria edizione: applicala sempre alla ROM originale, senza sovrapporla ad altre patch o a versioni precedenti del remix.
@@ -63,7 +84,7 @@ Ken continua a reagire ai colpi ricevuti e, per avanzare, bisogna comunque compl
 
 ## Collaudo
 
-**Entrambe le edizioni disponibili qui — italiana v0.11 e giapponese v0.11.1 — sono state collaudate con successo su un vero Sega Mega Drive.**
+**Le precedenti edizioni italiana v0.11 e giapponese v0.11.1 sono state collaudate con successo su un vero Sega Mega Drive.**
 
 Alle prove su hardware si affiancano i controlli in Genesis Plus GX su ingressi e scorrimento dei corridoi, nemici, dialoghi, passaggi agli eventi conclusivi, finale e funzionamento del cheat.
 
@@ -76,5 +97,8 @@ Ogni segnalazione è benvenuta, anzi incoraggiata! Aprite una **issue** indicand
 Foto e brevi video sono molto utili; non allegate ROM.
 
 Progetto a cura di **Dan Hero (Danilo Dellafrana)**, con sviluppo assistito da ChatGPT/Codex. Scelte di adattamento e collaudo su hardware reale a cura di Dan Hero.
+
+- **Luke McQueen** — Colonna sonora.
+- **Bisboch** — Saggezza e preziosi consigli.
 
 Hokuto Remix è un progetto amatoriale non ufficiale. Il gioco, i personaggi, la grafica e l’audio originali appartengono ai rispettivi titolari. I crediti originali del gioco sono stati conservati.
