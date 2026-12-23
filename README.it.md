@@ -12,7 +12,7 @@ L’idea nasce dalla voglia di rendere più piacevole un gioco a cui sono affezi
 
 La struttura dell’avventura rimane intatta: stessi nodi sulla mappa, stessi incontri, stessi boss. Per chi vuole giocarlo in italiano, il remix è disponibile anche con una traduzione che riprende nomi ed espressioni del nostro doppiaggio dell’anime.
 
-## Download — versioni beta
+## Download - versioni beta
 
 | Edizione | Patch | CRC32 risultante |
 | --- | --- | --- |
@@ -84,7 +84,7 @@ Ken continua a reagire ai colpi ricevuti e, per avanzare, bisogna comunque compl
 
 ## Collaudo
 
-**Le precedenti edizioni italiana v0.11 e giapponese v0.11.1 sono state collaudate con successo su un vero Sega Mega Drive.**
+**Tutte le versioni pubblicate di Hokuto Remix, sia italiane sia giapponesi, sono state personalmente collaudate e giocate fino alla fine da Dan Hero su un vero Sega Mega Drive.**
 
 Alle prove su hardware si affiancano i controlli in Genesis Plus GX su ingressi e scorrimento dei corridoi, nemici, dialoghi, passaggi agli eventi conclusivi, finale e funzionamento del cheat.
 
@@ -98,7 +98,7 @@ Foto e brevi video sono molto utili; non allegate ROM.
 
 Progetto a cura di **Dan Hero (Danilo Dellafrana)**, con sviluppo assistito da ChatGPT/Codex. Scelte di adattamento e collaudo su hardware reale a cura di Dan Hero.
 
-- **Luke McQueen** — Colonna sonora.
-- **Bisboch** — Saggezza e preziosi consigli.
+- **Luke McQueen** - Colonna sonora.
+- **Bisboch** - Saggezza e preziosi consigli.
 
 Hokuto Remix è un progetto amatoriale non ufficiale. Il gioco, i personaggi, la grafica e l’audio originali appartengono ai rispettivi titolari. I crediti originali del gioco sono stati conservati.
