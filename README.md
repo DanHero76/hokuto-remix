@@ -12,7 +12,7 @@ This project grew out of a simple wish: to make a game I’m fond of more enjoya
 
 The adventure keeps its original structure, map locations, story encounters and bosses. An Italian edition is also available, with a translation inspired by the names and dialogue of the Italian anime dub.
 
-## Downloads — beta releases
+## Downloads - beta releases
 
 | Edition | Patch | Output CRC32 |
 | --- | --- | --- |
@@ -84,7 +84,7 @@ Kenshiro still reacts to enemy hits, and you still need to complete the encounte
 
 ## Testing
 
-**The earlier Italian v0.11 and Japanese v0.11.1 editions were successfully tested on a real Sega Mega Drive.**
+**All released versions of Hokuto Remix, both Italian and Japanese, have been personally tested and played through to completion by Dan Hero on real Sega Mega Drive hardware.**
 
 Hardware testing is complemented by targeted Genesis Plus GX checks covering corridor entrances, scrolling, enemies, dialogue, transitions to concluding events, the ending and the cheat.
 
@@ -98,7 +98,7 @@ Screenshots and short videos are useful. Please do not attach ROM files.
 
 Project by **Dan Hero (Danilo Dellafrana)**, with development assisted by ChatGPT/Codex. Adaptation decisions and real-hardware testing by Dan Hero.
 
-- **Luke McQueen** — Soundtrack.
-- **Bisboch** — Wisdom and invaluable advice.
+- **Luke McQueen** - Soundtrack.
+- **Bisboch** - Wisdom and invaluable advice.
 
 Hokuto Remix is an unofficial fan project. The original game, characters, graphics and audio belong to their respective rights holders. The original in-game credits have been preserved.
