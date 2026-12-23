@@ -12,14 +12,18 @@ This project grew out of a simple wish: to make a game I’m fond of more enjoya
 
 The adventure keeps its original structure, map locations, story encounters and bosses. An Italian edition is also available, with a translation inspired by the names and dialogue of the Italian anime dub.
 
-## Downloads - beta releases
+## Downloads — latest release and previous betas
 
 | Edition | Patch | Output CRC32 |
 | --- | --- | --- |
-| **Gameplay remix + Italian translation · v20** | [Download BPS](patches/Hokuto-Remix-v20-IT.bps) | `674BD8D2` |
-| **Gameplay remix + original Japanese text · v20** | [Download BPS](patches/Hokuto-Remix-v20-JP.bps) | `97BD1AC8` |
+| **Gameplay remix + Italian translation · v20 Final** | [Download BPS](patches/Hokuto-Remix-v20-Finale-IT.bps) | `23898F73` |
+| **Gameplay remix + original Japanese text · v20 Final** | [Download BPS](patches/Hokuto-Remix-v20-Finale-JP.bps) | `FB67E93C` |
 | Gameplay remix + Italian translation · v0.11 | [Download BPS](patches/Hokuto-II-v11-Italiano.bps) | `5DD1D3C1` |
 | Gameplay remix + original Japanese text · v0.11.1 | [Download BPS](patches/Hokuto-Remix-v11-1-JP.bps) | `EE123EAF` |
+
+All patches require the **original Japanese ROM**, not the *Last Battle* ROM. The Japanese edition retains the original text; it is not an English translation.
+
+v20 Final is the latest release for both editions, featuring the complete Remix soundtrack, including Love Song during the ending. Earlier beta releases remain available for reference.
 
 All patches require the **original Japanese ROM**, not the *Last Battle* ROM. The Japanese edition retains the original text; it is not an English translation.
 
@@ -57,6 +61,7 @@ Special thanks to **Luke McQueen** for the Remix soundtrack.
 | Tough Boy Loop | Stages |
 | Ai Wo Torimodose | Boss battles |
 | Heart of Madness | Map and interludes |
+| Love Song | Ending |
 
 ## Applying the patch
 
