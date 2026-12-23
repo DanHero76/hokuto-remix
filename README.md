@@ -31,7 +31,6 @@ The following changes describe the latest version.
 
 - **Four redesigned maze stages:** combat sections populated with enemies from their respective chapters.
 - **All concluding events preserved:** the Harn brothers, Lui the Celestial Empress, the fight with Han in his arena, and the seal at Taiseiden.
-- **Improved camera positioning:** Kenshiro stays centred during scrolling, giving you more room to see approaching enemies and react.
 - **Visual and event adjustments:** corrected floor graphics and improved spacing between characters during story encounters.
 - **A more gradual approach to Han:** a short stretch without enemies leads into the transition to his arena.
 - **Optional infinite health:** enabled through a title-screen code and switched off by default.
