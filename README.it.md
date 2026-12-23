@@ -31,7 +31,6 @@ Le modifiche elencate qui si riferiscono alla versione più recente.
 
 - **Quattro labirinti ripensati:** percorsi di combattimento con nemici provenienti dai rispettivi capitoli.
 - **Tutti gli eventi conclusivi conservati:** i Falchi Gemelli di Nanto, l’Imperatrice, lo scontro con Ronn nella sua arena e il sigillo del Santuario di Hokuto.
-- **Inquadratura più comoda:** durante lo scorrimento Ken rimane al centro dello schermo, lasciando più spazio per vedere arrivare i nemici e reagire.
 - **Fondali ed eventi rifiniti:** corretti i difetti del pavimento e migliorata la distanza tra i personaggi durante gli incontri.
 - **Un avvicinamento più graduale a Ronn:** un breve tratto senza nemici precede il passaggio alla sua arena.
 - **Energia infinita facoltativa:** si attiva con un codice nella schermata del titolo ed è disattivata normalmente.
