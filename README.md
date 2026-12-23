@@ -25,10 +25,6 @@ All patches require the **original Japanese ROM**, not the *Last Battle* ROM. Th
 
 v20 Final is the latest release for both editions, featuring the complete Remix soundtrack, including Love Song during the ending. Earlier beta releases remain available for reference.
 
-All patches require the **original Japanese ROM**, not the *Last Battle* ROM. The Japanese edition retains the original text; it is not an English translation.
-
-v20 is the latest release for both editions. Earlier beta releases remain available for reference. Japanese v0.11.1 fixed the entrance to the first prison in v0.11.
-
 ## What’s changed?
 
 The following changes describe the latest version.
