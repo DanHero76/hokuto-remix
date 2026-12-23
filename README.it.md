@@ -12,18 +12,18 @@ L’idea nasce dalla voglia di rendere più piacevole un gioco a cui sono affezi
 
 La struttura dell’avventura rimane intatta: stessi nodi sulla mappa, stessi incontri, stessi boss. Per chi vuole giocarlo in italiano, il remix è disponibile anche con una traduzione che riprende nomi ed espressioni del nostro doppiaggio dell’anime.
 
-## Download - versioni beta
+## Download — ultima versione e beta precedenti
 
 | Edizione | Patch | CRC32 risultante |
 | --- | --- | --- |
-| **Remix e traduzione italiana · v20** | [Scarica BPS](patches/Hokuto-Remix-v20-IT.bps) | `674BD8D2` |
-| **Remix con testi giapponesi originali · v20** | [Scarica BPS](patches/Hokuto-Remix-v20-JP.bps) | `97BD1AC8` |
+| **Remix e traduzione italiana · v20 Final** | [Scarica BPS](patches/Hokuto-Remix-v20-Finale-IT.bps) | `23898F73` |
+| **Remix con testi giapponesi originali · v20 Final** | [Scarica BPS](patches/Hokuto-Remix-v20-Finale-JP.bps) | `FB67E93C` |
 | Remix e traduzione italiana · v0.11 | [Scarica BPS](patches/Hokuto-II-v11-Italiano.bps) | `5DD1D3C1` |
 | Remix con testi giapponesi originali · v0.11.1 | [Scarica BPS](patches/Hokuto-Remix-v11-1-JP.bps) | `EE123EAF` |
 
 Tutte le patch si applicano alla **ROM giapponese originale**, non a quella di *Last Battle*. L’edizione giapponese mantiene i testi originali: non contiene una traduzione inglese.
 
-La v20 è la versione più recente di entrambe le edizioni. Le beta precedenti rimangono disponibili per riferimento. La v0.11.1 giapponese correggeva l’ingresso nella prima prigione della v0.11.
+La v20 Final è la versione più recente di entrambe le edizioni e include la colonna sonora completa del Remix, con Love Song ad accompagnare il finale. Le beta precedenti rimangono disponibili per riferimento.
 
 ## Cosa cambia
 
@@ -57,6 +57,7 @@ Grazie a **Luke McQueen** per la colonna sonora del Remix.
 | Tough Boy Loop | Stage |
 | Ai Wo Torimodose | Scontri con i boss |
 | Heart of Madness | Mappa e intermezzi |
+| Love Song | Finale |
 
 ## Come applicare la patch
 
